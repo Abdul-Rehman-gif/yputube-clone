@@ -1,0 +1,8 @@
+
+.box { width:150px; height:150px; position:absolute; }
+.red { background:red; top:50px; left:50px; }
+.blue { background:blue; top:100px; left:100px; }
+
+
+.blue { background:red; top:50px; left:50px; z-index: 10; }
+.red { background:blue; top:100px; left:100px; }

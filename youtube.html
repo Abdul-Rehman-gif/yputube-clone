@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- OVERLAY (mobile sidebar backdrop) -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MOBILE SEARCH BAR -->
+    <div class="mobile-search-bar" id="mobileSearch">
+        <input type="text" placeholder="Search YouTube">
+        <button>
+            <span class="material-icons">search</span>
+        </button>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-left">
+            <button class="icon-btn" id="menuBtn">
+                <span class="material-icons">menu</span>
+            </button>
+            <a class="logo" href="#">
+                <div class="logo-icon"></div>
+                <span class="logo-text">YouTube</span>
+            </a>
+        </div>
+
+        <div class="header-center">
+            <form class="search-form" onsubmit="return false;">
+                <input type="text" placeholder="Search">
+                <button class="search-btn">
+                    <span class="material-icons">search</span>
+                </button>
+            </form>
+            <button class="mic-btn">
+                <span class="material-icons">mic</span>
+            </button>
+        </div>
+
+        <div class="header-right">
+            <button class="icon-btn search-icon-mobile" id="searchToggle">
+                <span class="material-icons">search</span>
+            </button>
+            <button class="icon-btn">
+                <span class="material-icons">video_call</span>
+            </button>
+            <button class="icon-btn">
+                <span class="material-icons">notifications</span>
+            </button>
+            <div class="avatar">U</div>
+        </div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-section">
+                <a class="sidebar-item active" href="#" data-cat="All">
+                    <span class="material-icons">home</span><span>Home</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="Recommended">
+                    <span class="material-icons">explore</span><span>Explore</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="Live">
+                    <span class="material-icons">subscriptions</span><span>Subscriptions</span>
+                </a>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-label">You</div>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">switch_account</span><span>Your channel</span>
+                </a>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">history</span><span>History</span>
+                </a>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">playlist_play</span><span>Playlists</span>
+                </a>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">slideshow</span><span>Your videos</span>
+                </a>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">access_time</span><span>Watch later</span>
+                </a>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">thumb_up</span><span>Liked videos</span>
+                </a>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-label">Explore</div>
+                <a class="sidebar-item" href="#" data-cat="Trending">
+                    <span class="material-icons">local_fire_department</span><span>Trending</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="Music">
+                    <span class="material-icons">music_note</span><span>Music</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="Gaming">
+                    <span class="material-icons">sports_esports</span><span>Gaming</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="Films">
+                    <span class="material-icons">movie</span><span>Films</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="Sports">
+                    <span class="material-icons">sports_soccer</span><span>Sports</span>
+                </a>
+                <a class="sidebar-item" href="#" data-cat="News">
+                    <span class="material-icons">newspaper</span><span>News</span>
+                </a>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-label">More</div>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">settings</span><span>Settings</span>
+                </a>
+                <a class="sidebar-item" href="#">
+                    <span class="material-icons">help</span><span>Help</span>
+                </a>
+            </div>
+        </nav>
+
+        <!-- CONTENT AREA -->
+        <main class="main">
+
+            <!-- FILTER CHIPS -->
+            <div class="chips" id="chips">
+                <button class="chip active" data-cat="All">All</button>
+                <button class="chip" data-cat="Recommended">Recommended</button>
+                <button class="chip" data-cat="Live">Live</button>
+                <button class="chip" data-cat="Music">Music</button>
+                <button class="chip" data-cat="Gaming">Gaming</button>
+                <button class="chip" data-cat="Films">Films</button>
+                <button class="chip" data-cat="News">News</button>
+                <button class="chip" data-cat="Sports">Sports</button>
+                <button class="chip" data-cat="Trending">Trending</button>
+                <button class="chip" data-cat="HTML & CSS">HTML & CSS</button>
+                <button class="chip" data-cat="JavaScript">JavaScript</button>
+                <button class="chip" data-cat="React">React</button>
+                <button class="chip" data-cat="Python">Python</button>
+            </div>
+
+            <!-- VIDEO GRID (populated by script.js) -->
+            <div class="video-grid" id="videoGrid"></div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
